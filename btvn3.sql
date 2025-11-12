@@ -1,0 +1,31 @@
+
+CREATE DATABASE CompanyDB;
+
+USE companydb;
+
+CREATE TABLE Employees(
+ EmployeeID INT Primary Key AUTO_INCREMENT,
+ FirstName VARCHAR(50),
+ LastName VARCHAR(50)
+ );
+ 
+SELECT * FROM `emplpyees`;
+
+
+ALTER TABLE`employees`
+ADD COLUMN HireDate date;
+
+ALTER TABLE`employees`
+ADD COLUMN Salary into
+
+INSERT INTO Employees (FirstName, LastName, HireDate, Salary)
+VALUES
+('NHU', 'LE', '2020-09/15', 9000.00),
+('NGOC', 'NGUYEN', '2023-08-24', 7000.00),
+('HONG', 'NGUYEN', '2023-12-31', 8000.00);
+
+SELECT * FROM Employees;
+
+
+
+
